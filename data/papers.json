@@ -1,5 +1,296 @@
 [
   {
+    "id": "10.5755/j02.mech.44274",
+    "doi": "10.5755/j02.mech.44274",
+    "title": "Dynamic Stability of an S-FGMs Micro Shell with Temperature–Dependent Properties Subjected to a Swirling Annular Flow Considering Fluid Viscosity",
+    "authors": [
+      "Wen-Bo NING",
+      "Xinping XU",
+      "Yue ZHOU"
+    ],
+    "year": 2026,
+    "date": "2026-11-27",
+    "venue": "Mechanics",
+    "type": "journal-article",
+    "url": "https://doi.org/10.5755/j02.mech.44274",
+    "topics": [
+      "plates"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-11-29",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.5755%2Fj02.mech.44274",
+        "checked": "2026-11-29"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7240232430",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "10.5194/hess-30-7345-2026",
+    "doi": "10.5194/hess-30-7345-2026",
+    "title": "Physically anchored multi-resolution neural operator  framework for flood inundation prediction",
+    "authors": [
+      "Abdolmehdi Behroozi",
+      "Kathryn Lawson",
+      "Chaopeng Shen"
+    ],
+    "year": 2026,
+    "date": "2026-11-27",
+    "venue": "Hydrology and Earth System Sciences",
+    "type": "journal-article",
+    "url": "https://doi.org/10.5194/hess-30-7345-2026",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-11-29",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.5194%2Fhess-30-7345-2026",
+        "checked": "2026-11-29"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7160913534",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "10.21203/rs.3.rs-11822020/v1",
+    "doi": "10.21203/rs.3.rs-11822020/v1",
+    "title": "Dynamic Behavior of Functionally Graded Beams Supported by Three-Parameter Viscoelastic Foundations",
+    "authors": [
+      "Khayra Draouche",
+      "Sihame Ait Yahia",
+      "Lazreg Hadji",
+      "Nafissa Zouatnia",
+      "Hassen Ait Atmane",
+      "Royal Madan",
+      "Riadh Bennai"
+    ],
+    "year": 2026,
+    "date": "2026-11-27",
+    "venue": "",
+    "type": "posted-content",
+    "url": "https://doi.org/10.21203/rs.3.rs-11822020/v1",
+    "topics": [
+      "plates",
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-11-29",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.21203%2Frs.3.rs-11822020%2Fv1",
+        "checked": "2026-11-29"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7240226738",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "10.1177/14759217261506926",
+    "doi": "10.1177/14759217261506926",
+    "title": "Domain adaptation in structural health monitoring of civil infrastructure: A systematic review",
+    "authors": [
+      "Yifeng Zhang",
+      "Xiao Liang"
+    ],
+    "year": 2026,
+    "date": "2026-11-27",
+    "venue": "Structural Health Monitoring",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1177/14759217261506926",
+    "topics": [
+      "inverse"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-11-29",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1177%2F14759217261506926",
+        "checked": "2026-11-29"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7117110667",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "10.1088/1748-605x/aeb844",
+    "doi": "10.1088/1748-605x/aeb844",
+    "title": "Design and fabrication of functionally graded 3D polymeric scaffolds for simultaneous cell support and localized microRNA delivery",
+    "authors": [
+      "Andisheh Talaei",
+      "Ardeshir Talaei",
+      "Zohreh Daraeinejad",
+      "Ehsan Arefian",
+      "Ehsan Seyedjafari"
+    ],
+    "year": 2026,
+    "date": "2026-11-27",
+    "venue": "Biomedical Materials",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1088/1748-605x/aeb844",
+    "topics": [
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-11-29",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1088%2F1748-605x%2Faeb844",
+        "checked": "2026-11-29"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7223229794",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "10.1088/1361-6501/aebd0d",
+    "doi": "10.1088/1361-6501/aebd0d",
+    "title": "Towards trustworthy remaining useful life prediction of bearing based on a Bayesian physics-informed neural network",
+    "authors": [
+      "Chengying Zhao",
+      "Zekun He",
+      "Yujiao Wang",
+      "Jinbao Zhao",
+      "Xiaotian Bai",
+      "Huaitao Shi",
+      "Jian Zhang",
+      "Xianzhen Huang"
+    ],
+    "year": 2026,
+    "date": "2026-11-27",
+    "venue": "Measurement Science and Technology",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1088/1361-6501/aebd0d",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-11-29",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1088%2F1361-6501%2Faebd0d",
+        "checked": "2026-11-29"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7225167665",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "10.1038/s41598-026-80925-z",
+    "doi": "10.1038/s41598-026-80925-z",
+    "title": "Explainable machine learning for predicting rheological and mechanical properties of 3D-printed concrete",
+    "authors": [
+      "K. Vasugi",
+      "M. Vignesh",
+      "Sanjeev Kumar",
+      "Aravindkumar Sekar"
+    ],
+    "year": 2026,
+    "date": "2026-11-27",
+    "venue": "Scientific Reports",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1038/s41598-026-80925-z",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-11-29",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1038%2Fs41598-026-80925-z",
+        "checked": "2026-11-29"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7240256822",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "10.1007/s10915-026-03519-x",
+    "doi": "10.1007/s10915-026-03519-x",
+    "title": "Adaptive Physics-Informed Randomized Neural Networks with a Partition of Unity for Solving PDEs",
+    "authors": [
+      "Ran Bi",
+      "Weibing Deng"
+    ],
+    "year": 2026,
+    "date": "2026-11-27",
+    "venue": "Journal of Scientific Computing",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1007/s10915-026-03519-x",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-11-29",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1007%2Fs10915-026-03519-x",
+        "checked": "2026-11-29"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7154188461",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
     "id": "10.68152/2626",
     "doi": "10.68152/2626",
     "title": "Machine learning-based inverse design framework for mechanical springs",
@@ -103,6 +394,43 @@
         "name": "OpenAlex",
         "url": "https://openalex.org/W7225305339",
         "checked": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "10.1177/1351010x261507709",
+    "doi": "10.1177/1351010x261507709",
+    "title": "Sandwich panels with functionally graded brick core and resin skins reinforced with glass fiber: Physical, mechanical, and insulating characteristics",
+    "authors": [
+      "Ahmed Ould Amer",
+      "Mohamed Amin Bouzidi",
+      "José Carlos Rebollo Alburquerque",
+      "Maria Natividad Antón Iglesias"
+    ],
+    "year": 2026,
+    "date": "2026-11-26",
+    "venue": "Building Acoustics",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1177/1351010x261507709",
+    "topics": [
+      "plates",
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-11-29",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1177%2F1351010x261507709",
+        "checked": "2026-11-29"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W4400931899",
+        "checked": "2026-11-29"
       }
     ]
   },
