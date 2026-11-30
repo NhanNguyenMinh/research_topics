@@ -1,5 +1,117 @@
 [
   {
+    "id": "10.15625/0866-7136/23854",
+    "doi": "10.15625/0866-7136/23854",
+    "title": "Dynamic Response of Dual-Damped Plates on Pasternak Foundations under Moving Distributed Loads using Finite Difference and Crank--Nicolson Schemes",
+    "authors": [
+      "S. A. Jimoh",
+      "A. Adedowole",
+      "O. O. Niyi",
+      "A. S. Adeoye"
+    ],
+    "year": 2026,
+    "date": "2026-11-28",
+    "venue": "Vietnam Journal of Mechanics",
+    "type": "journal-article",
+    "url": "https://doi.org/10.15625/0866-7136/23854",
+    "topics": [
+      "plates"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-11-30",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.15625%2F0866-7136%2F23854",
+        "checked": "2026-11-30"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7240558653",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "10.1142/s021945542850085x",
+    "doi": "10.1142/s021945542850085x",
+    "title": "Free and Forced Vibration of Functionally Graded Graphene Nanocomposite Annular Plates with Various Geometric Imperfections",
+    "authors": [
+      "Helong Wu",
+      "Zhenhao Yang",
+      "Zhicheng Yang",
+      "Jun Zhu",
+      "Zheng Zhang",
+      "Xiaogui Wang"
+    ],
+    "year": 2026,
+    "date": "2026-11-28",
+    "venue": "International Journal of Structural Stability and Dynamics",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1142/s021945542850085x",
+    "topics": [
+      "plates",
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-11-30",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1142%2Fs021945542850085x",
+        "checked": "2026-11-30"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7229700388",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "10.1002/jcis.70007",
+    "doi": "10.1002/jcis.70007",
+    "title": "Physics‐Distilled Neural Network Enabled by Large Language Models for Manufacturing Process–Property Predictive Modeling",
+    "authors": [
+      "Ge Song",
+      "Kiarash Naghavi Khanghah",
+      "Anandkumar Patel",
+      "Rajiv Malhotra",
+      "Hongyi Xu"
+    ],
+    "year": 2026,
+    "date": "2026-11-28",
+    "venue": "Journal of Computing and Information Science in Engineering",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1002/jcis.70007",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-11-30",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1002%2Fjcis.70007",
+        "checked": "2026-11-30"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7164310135",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "10.5755/j02.mech.44274",
     "doi": "10.5755/j02.mech.44274",
     "title": "Dynamic Stability of an S-FGMs Micro Shell with Temperature–Dependent Properties Subjected to a Swirling Annular Flow Considering Fluid Viscosity",
