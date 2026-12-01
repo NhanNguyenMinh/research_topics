@@ -1,5 +1,151 @@
 [
   {
+    "id": "10.12913/22998624/231212",
+    "doi": "10.12913/22998624/231212",
+    "title": "Stiffness assessment of nested lattice architectures: Gains, limits, and design rules for node-coincident polymer lattices",
+    "authors": [
+      "Mikołaj Kazimierczak",
+      "Mirosław Bocian"
+    ],
+    "year": 2026,
+    "date": "2026-12-01",
+    "venue": "Advances in Science and Technology Research Journal",
+    "type": "journal-article",
+    "url": "https://doi.org/10.12913/22998624/231212",
+    "topics": [
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-01",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.12913%2F22998624%2F231212",
+        "checked": "2026-12-01"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7240539587",
+        "checked": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "10.11591/ijict.v15i4.pp1829-1840",
+    "doi": "10.11591/ijict.v15i4.pp1829-1840",
+    "title": "Expert system for motorcycle damage diagnosis using certainty factor and case-based reasoning methods",
+    "authors": [
+      "Anthony Anggrawan",
+      "Christofer Satria",
+      "Bambang Krismono Triwijoyo",
+      "Dadang Priyanto",
+      "Hasbullah Hasbullah",
+      "Victoria Cynthia Rebecca"
+    ],
+    "year": 2026,
+    "date": "2026-12-01",
+    "venue": "International Journal of Informatics and Communication Technology (IJ-ICT)",
+    "type": "journal-article",
+    "url": "https://doi.org/10.11591/ijict.v15i4.pp1829-1840",
+    "topics": [
+      "inverse"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-01",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.11591%2Fijict.v15i4.pp1829-1840",
+        "checked": "2026-12-01"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7224786889",
+        "checked": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "10.1007/s11029-026-10428-5",
+    "doi": "10.1007/s11029-026-10428-5",
+    "title": "An efficient C0 finite element approach for FG-CNTRC plates using refined inverse hyperbolic sine-Based kinematics",
+    "authors": [
+      "Surya Dev Singh",
+      "Rosalin Sahoo"
+    ],
+    "year": 2026,
+    "date": "2026-11-30",
+    "venue": "Mechanics of Composite Materials",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1007/s11029-026-10428-5",
+    "topics": [
+      "plates",
+      "fem"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-01",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1007%2Fs11029-026-10428-5",
+        "checked": "2026-12-01"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7241636540",
+        "checked": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "10.1002/pen.71028",
+    "doi": "10.1002/pen.71028",
+    "title": "Highly Dispersed Carbon Nanotubes/Carbon Black Dual Filler in Natural Rubber Composites by Wet Masterbatch: Experiment and Finite Element Analysis Validation",
+    "authors": [
+      "Lu An",
+      "Youbin Fu",
+      "Zhanfu Yong",
+      "Qingbin Zhang",
+      "Xiaohui Wu",
+      "Shipeng Wen",
+      "Liqun Zhang"
+    ],
+    "year": 2026,
+    "date": "2026-11-30",
+    "venue": "Polymer Engineering & Science",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1002/pen.71028",
+    "topics": [
+      "fem"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-01",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1002%2Fpen.71028",
+        "checked": "2026-12-01"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7241672345",
+        "checked": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "10.15625/0866-7136/23854",
     "doi": "10.15625/0866-7136/23854",
     "title": "Dynamic Response of Dual-Damped Plates on Pasternak Foundations under Moving Distributed Loads using Finite Difference and Crank--Nicolson Schemes",
