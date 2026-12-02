@@ -1,5 +1,40 @@
 [
   {
+    "id": "10.15625/0866-7136/24527",
+    "doi": "10.15625/0866-7136/24527",
+    "title": "The isogeometric vibration of the FGP-GPLRC hexagonal honeycomb sandwich plate with FG-CNTRC face layers",
+    "authors": [
+      "Nguyen Thi Ngan",
+      "Pham Tan Hung"
+    ],
+    "year": 2026,
+    "date": "2026-12-01",
+    "venue": "Vietnam Journal of Mechanics",
+    "type": "journal-article",
+    "url": "https://doi.org/10.15625/0866-7136/24527",
+    "topics": [
+      "plates",
+      "fem"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-02",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.15625%2F0866-7136%2F24527",
+        "checked": "2026-12-02"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7241973637",
+        "checked": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "10.12913/22998624/231212",
     "doi": "10.12913/22998624/231212",
     "title": "Stiffness assessment of nested lattice architectures: Gains, limits, and design rules for node-coincident polymer lattices",
@@ -68,6 +103,152 @@
         "name": "OpenAlex",
         "url": "https://openalex.org/W7224786889",
         "checked": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "10.1088/1361-665x/aec5a7",
+    "doi": "10.1088/1361-665x/aec5a7",
+    "title": "Multi-frequency bandgap characteristics of a novel asymmetric piezoelectric shunting metamaterial beam: theory and experiment",
+    "authors": [
+      "Qiangsheng Rong",
+      "Yang Pan",
+      "Anhua Chen",
+      "Rui Yang",
+      "Yue Peng",
+      "Yongshuai Gan",
+      "Zhengxiang Lai"
+    ],
+    "year": 2026,
+    "date": "2026-12-01",
+    "venue": "Smart Materials and Structures",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1088/1361-665x/aec5a7",
+    "topics": [
+      "plates"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-02",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1088%2F1361-665x%2Faec5a7",
+        "checked": "2026-12-02"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7238847248",
+        "checked": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "10.1063/5.0355823",
+    "doi": "10.1063/5.0355823",
+    "title": "Solving the 2D Maxwell’s equations using neural networks with local converging inputs",
+    "authors": [
+      "Harris Cobb",
+      "Hwi Lee",
+      "Yingjie Liu"
+    ],
+    "year": 2026,
+    "date": "2026-12-01",
+    "venue": "AIP Advances",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1063/5.0355823",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-02",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1063%2F5.0355823",
+        "checked": "2026-12-02"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W4319453614",
+        "checked": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "10.1038/s41592-026-03248-x",
+    "doi": "10.1038/s41592-026-03248-x",
+    "title": "Physics-based, data-driven cell-scale membrane simulations with HMFF",
+    "authors": [
+      "Valentin J. Maurer",
+      "Marc Siggel",
+      "Rasmus K. Jensen",
+      "Julia Mahamid",
+      "Jan Kosinski",
+      "Weria Pezeshkian"
+    ],
+    "year": 2026,
+    "date": "2026-12-01",
+    "venue": "Nature Methods",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1038/s41592-026-03248-x",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-02",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1038%2Fs41592-026-03248-x",
+        "checked": "2026-12-02"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W4410797950",
+        "checked": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "10.1002/pls2.70077",
+    "doi": "10.1002/pls2.70077",
+    "title": "Effect of Multiwalled Carbon Nanotube‐Coated Hemp Fibers on the Performance of Carbon/Hemp Hybrid Phenolic Composites: Experimental Investigation and Artificial Neural Network‐Based Prediction",
+    "authors": [
+      "Sathiya Priya Lakshmanan",
+      "Jesuarockiam Naveen"
+    ],
+    "year": 2026,
+    "date": "2026-12-01",
+    "venue": "SPE Polymers",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1002/pls2.70077",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-02",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1002%2Fpls2.70077",
+        "checked": "2026-12-02"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7241961449",
+        "checked": "2026-12-02"
       }
     ]
   },
@@ -142,6 +323,45 @@
         "name": "OpenAlex",
         "url": "https://openalex.org/W7241672345",
         "checked": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "10.1002/pamm.70291",
+    "doi": "10.1002/pamm.70291",
+    "title": "A Parametric Study of Various Geometric Factors Relevant to an Iterative Beam Fitting Procedure for Auxetic Lattices",
+    "authors": [
+      "Nicolas Grünfelder",
+      "Lars Kälber",
+      "Maximilian Friedrichs‐Dachale",
+      "Navina Waschinsky",
+      "Matthias Haupt",
+      "Tim Ricken"
+    ],
+    "year": 2026,
+    "date": "2026-11-30",
+    "venue": "Proceedings in Applied Mathematics and Mechanics",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1002/pamm.70291",
+    "topics": [
+      "plates",
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-02",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1002%2Fpamm.70291",
+        "checked": "2026-12-02"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7241662173",
+        "checked": "2026-12-02"
       }
     ]
   },
