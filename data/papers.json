@@ -1,5 +1,83 @@
 [
   {
+    "id": "10.1038/s41598-026-77344-5",
+    "doi": "10.1038/s41598-026-77344-5",
+    "title": "Physics-integrated machine learning framework for predicting the load capacity of single row bolted steel-wood-steel connections in tropical hardwoods",
+    "authors": [
+      "Md. Abdul Kaium Mia",
+      "Abdul Razak Abdul Karim",
+      "Norazzlina M.Sa’don",
+      "Md. Habibur Rahman Sobuz",
+      "Borsha Podder",
+      "Siti Hanim Sahari",
+      "Teng Xin Yao",
+      "Nur Liza Rahim",
+      "Pierre Quenneville"
+    ],
+    "year": 2026,
+    "date": "2026-12-02",
+    "venue": "Scientific Reports",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1038/s41598-026-77344-5",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-04",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1038%2Fs41598-026-77344-5",
+        "checked": "2026-12-04"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7166877474",
+        "checked": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "10.1038/s41524-026-02395-1",
+    "doi": "10.1038/s41524-026-02395-1",
+    "title": "Data-driven thermal and mechanical modeling of defective covalent organic frameworks",
+    "authors": [
+      "Aleksander Szewczyk",
+      "Leonardo Medrano Sandonas",
+      "David Bodesheim",
+      "Bohayra Mortazavi",
+      "Gianaurelio Cuniberti"
+    ],
+    "year": 2026,
+    "date": "2026-12-02",
+    "venue": "npj Computational Materials",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1038/s41524-026-02395-1",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-04",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1038%2Fs41524-026-02395-1",
+        "checked": "2026-12-04"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7155499672",
+        "checked": "2026-12-04"
+      }
+    ]
+  },
+  {
     "id": "10.15625/0866-7136/24527",
     "doi": "10.15625/0866-7136/24527",
     "title": "The isogeometric vibration of the FGP-GPLRC hexagonal honeycomb sandwich plate with FG-CNTRC face layers",
