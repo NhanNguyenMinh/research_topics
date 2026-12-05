@@ -1,5 +1,179 @@
 [
   {
+    "id": "10.2514/1.g010034",
+    "doi": "10.2514/1.g010034",
+    "title": "Physics-Informed Learning for Orbital Uncertainty Propagation with Error Bounds",
+    "authors": [
+      "Chun-Wei Kong",
+      "Morteza Lahijanian",
+      "Jay McMahon"
+    ],
+    "year": 2026,
+    "date": "2026-12-03",
+    "venue": "Journal of Guidance, Control, and Dynamics",
+    "type": "journal-article",
+    "url": "https://doi.org/10.2514/1.g010034",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-05",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.2514%2F1.g010034",
+        "checked": "2026-12-05"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7207583480",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "10.1103/slgz-hdcf",
+    "doi": "10.1103/slgz-hdcf",
+    "title": "Data-driven reconstruction of band dispersion and quantum geometry via Koopman dynamic mode decomposition",
+    "authors": [
+      "Yiming Pan",
+      "Jinze He",
+      "Jiapeng Yang",
+      "Zhiwei Fan"
+    ],
+    "year": 2026,
+    "date": "2026-12-03",
+    "venue": "APS Open Science",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1103/slgz-hdcf",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-05",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1103%2Fslgz-hdcf",
+        "checked": "2026-12-05"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7160644378",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "10.1038/s41598-026-78534-x",
+    "doi": "10.1038/s41598-026-78534-x",
+    "title": "Ultra-fast granular porous media generation: a GPU-accelerated list-indexed explicit time-stepping QSGS algorithm",
+    "authors": [
+      "Ruofan Wang",
+      "Mohammed Al Kobaisi"
+    ],
+    "year": 2026,
+    "date": "2026-12-03",
+    "venue": "Scientific Reports",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1038/s41598-026-78534-x",
+    "topics": [
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-05",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1038%2Fs41598-026-78534-x",
+        "checked": "2026-12-05"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7128829196",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "10.3390/machines14121439",
+    "doi": "10.3390/machines14121439",
+    "title": "Global–Local Transitions in Buckling and Free Vibration of Finite Lattice Columns: Mechanical Scaling and Machine Learning Prediction",
+    "authors": [
+      "Fahimeh Mehralian",
+      "Fevzi Çakmak Bolat"
+    ],
+    "year": 2026,
+    "date": "2026-12-02",
+    "venue": "Machines",
+    "type": "journal-article",
+    "url": "https://doi.org/10.3390/machines14121439",
+    "topics": [
+      "sciml",
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-05",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.3390%2Fmachines14121439",
+        "checked": "2026-12-05"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7242264367",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "10.1177/10775463261513334",
+    "doi": "10.1177/10775463261513334",
+    "title": "Vibration analysis of axially functionally graded viscoelastic arches with hysteretic damping",
+    "authors": [
+      "Konuralp Girgin",
+      "Kutlu Darılmaz"
+    ],
+    "year": 2026,
+    "date": "2026-12-02",
+    "venue": "Journal of Vibration and Control",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1177/10775463261513334",
+    "topics": [
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-05",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1177%2F10775463261513334",
+        "checked": "2026-12-05"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7242450364",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "10.1038/s41598-026-77344-5",
     "doi": "10.1038/s41598-026-77344-5",
     "title": "Physics-integrated machine learning framework for predicting the load capacity of single row bolted steel-wood-steel connections in tropical hardwoods",
