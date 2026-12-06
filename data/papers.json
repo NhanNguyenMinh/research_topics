@@ -1,5 +1,186 @@
 [
   {
+    "id": "10.3390/polym18233068",
+    "doi": "10.3390/polym18233068",
+    "title": "Influence of Auxetic Topology and Geometric Grading on the Mechanical Response of 3D-Printed PLA Structures",
+    "authors": [
+      "George Catalin Cristea",
+      "Cristina-Elisabeta Pelin",
+      "George Pelin",
+      "Mihail Botan",
+      "Sorina Ilina"
+    ],
+    "year": 2026,
+    "date": "2026-12-04",
+    "venue": "Polymers",
+    "type": "journal-article",
+    "url": "https://doi.org/10.3390/polym18233068",
+    "topics": [
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-06",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.3390%2Fpolym18233068",
+        "checked": "2026-12-06"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7242586938",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "10.3389/fbuil.2026.2017676",
+    "doi": "10.3389/fbuil.2026.2017676",
+    "title": "An AI-driven neural network for seismic damage prediction",
+    "authors": [
+      "Fatma Zohra Belhadj",
+      "Mohammed Chabaat"
+    ],
+    "year": 2026,
+    "date": "2026-12-04",
+    "venue": "Frontiers in Built Environment",
+    "type": "journal-article",
+    "url": "https://doi.org/10.3389/fbuil.2026.2017676",
+    "topics": [
+      "sciml",
+      "inverse"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-06",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.3389%2Ffbuil.2026.2017676",
+        "checked": "2026-12-06"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7242569295",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "10.1088/1572-9494/ae9c1b",
+    "doi": "10.1088/1572-9494/ae9c1b",
+    "title": "Nonlinear residual-connected adaptive sampling physics-informed neural networks for high-order rogue waves of the Kuralay-II equation",
+    "authors": [
+      "Zhenbang Wei",
+      "Hongli An"
+    ],
+    "year": 2026,
+    "date": "2026-12-04",
+    "venue": "Communications in Theoretical Physics",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1088/1572-9494/ae9c1b",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-06",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1088%2F1572-9494%2Fae9c1b",
+        "checked": "2026-12-06"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7203796570",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "10.1007/s40964-026-02111-x",
+    "doi": "10.1007/s40964-026-02111-x",
+    "title": "Microstructure engineering of Ti-6Al-4V in laser powder bed fusion via 1D thermal modeling and supporting experiments",
+    "authors": [
+      "Carina van der Linde",
+      "Iason Sideris",
+      "Léa Deillon",
+      "Mohamadreza Afrasiabi",
+      "Markus Bambach"
+    ],
+    "year": 2026,
+    "date": "2026-12-04",
+    "venue": "Progress in Additive Manufacturing",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1007/s40964-026-02111-x",
+    "topics": [
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-06",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1007%2Fs40964-026-02111-x",
+        "checked": "2026-12-06"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7161825992",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "10.1007/s40964-026-02098-5",
+    "doi": "10.1007/s40964-026-02098-5",
+    "title": "OpenLattice: a research-oriented platform for accelerating design-to-manufacturing workflow of diverse lattice architectures for additive manufacturing",
+    "authors": [
+      "Cemal Efe Gayir",
+      "Emin Emre Ozdilek",
+      "Mirhan Ozdemir",
+      "Ugur Simsek",
+      "Polat Sendur",
+      "Gullu Kiziltas"
+    ],
+    "year": 2026,
+    "date": "2026-12-04",
+    "venue": "Progress in Additive Manufacturing",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1007/s40964-026-02098-5",
+    "topics": [
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-06",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1007%2Fs40964-026-02098-5",
+        "checked": "2026-12-06"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7128477517",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
     "id": "10.2514/1.g010034",
     "doi": "10.2514/1.g010034",
     "title": "Physics-Informed Learning for Orbital Uncertainty Propagation with Error Bounds",
@@ -9192,6 +9373,44 @@
     ],
     "metadata_status": "verified-crossref",
     "selection": "profile-discovery"
+  },
+  {
+    "id": "10.1051/e3sconf/202676201004",
+    "doi": "10.1051/e3sconf/202676201004",
+    "title": "Computational Design Strategies for Auxetic Metamaterials: From Topology Optimization to AI-Based Design",
+    "authors": [
+      "Intan Mahardika",
+      "Abel Cherouat",
+      "David Bassir",
+      "Kasturi Borah",
+      "Mohammad Talha"
+    ],
+    "year": 2026,
+    "date": "2026",
+    "venue": "E3S Web of Conferences",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1051/e3sconf/202676201004",
+    "topics": [
+      "materials",
+      "design"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-06",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1051%2Fe3sconf%2F202676201004",
+        "checked": "2026-12-06"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7242602171",
+        "checked": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "10.1039/d6ra08126f",
