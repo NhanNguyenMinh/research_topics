@@ -1,5 +1,74 @@
 [
   {
+    "id": "10.15625/0866-7136/24587",
+    "doi": "10.15625/0866-7136/24587",
+    "title": "A Load-Factor-Conditioned physics-informed surrogate network for linear elasticity",
+    "authors": [
+      "Mai Duc Dai"
+    ],
+    "year": 2026,
+    "date": "2026-12-05",
+    "venue": "Vietnam Journal of Mechanics",
+    "type": "journal-article",
+    "url": "https://doi.org/10.15625/0866-7136/24587",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-07",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.15625%2F0866-7136%2F24587",
+        "checked": "2026-12-07"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7244793585",
+        "checked": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "10.1029/2026jd048095",
+    "doi": "10.1029/2026jd048095",
+    "title": "UPhy‐WaveNet: An Uncertainty‐Aware Physics‐Informed Wavelet‐Decoupled Network for Multi‐Scale Wind Field Prediction",
+    "authors": [
+      "Junlin Fang",
+      "Suting Chen",
+      "Xi Chen",
+      "Bingcheng Wan"
+    ],
+    "year": 2026,
+    "date": "2026-12-05",
+    "venue": "Journal of Geophysical Research: Atmospheres",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1029/2026jd048095",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-07",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1029%2F2026jd048095",
+        "checked": "2026-12-07"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7244547034",
+        "checked": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "10.3390/polym18233068",
     "doi": "10.3390/polym18233068",
     "title": "Influence of Auxetic Topology and Geometric Grading on the Mechanical Response of 3D-Printed PLA Structures",
@@ -68,6 +137,40 @@
         "name": "OpenAlex",
         "url": "https://openalex.org/W7242569295",
         "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "10.1177/00219983261512855",
+    "doi": "10.1177/00219983261512855",
+    "title": "Buckling-strength maximization of graphite/epoxy sandwich panels with honeycomb and foam cores using a hybrid GA–SQP algorithm",
+    "authors": [
+      "Mustafa Bahri Oktay",
+      "Hamza Arda Deveci"
+    ],
+    "year": 2026,
+    "date": "2026-12-04",
+    "venue": "Journal of Composite Materials",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1177/00219983261512855",
+    "topics": [
+      "plates"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-07",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1177%2F00219983261512855",
+        "checked": "2026-12-07"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7242563356",
+        "checked": "2026-12-07"
       }
     ]
   },
