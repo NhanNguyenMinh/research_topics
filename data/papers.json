@@ -1,5 +1,117 @@
 [
   {
+    "id": "10.1186/s11671-026-05211-3",
+    "doi": "10.1186/s11671-026-05211-3",
+    "title": "Deep learning surrogate modeling of MHD Eyring-Powell nanofluid flow with Brownian motion, thermophoresis, and viscous effects",
+    "authors": [
+      "Zahoor Shah",
+      "Muflih Alhazmi",
+      "Hamza Iqbal",
+      "Nafisa A. Albasheir",
+      "Hela Elmannai"
+    ],
+    "year": 2026,
+    "date": "2026-12-06",
+    "venue": "Discover Nano",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1186/s11671-026-05211-3",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-08",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1186%2Fs11671-026-05211-3",
+        "checked": "2026-12-08"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7246067003",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "10.1186/s11671-026-05206-0",
+    "doi": "10.1186/s11671-026-05206-0",
+    "title": "Stochastic physics-informed neural network modeling of Cattaneo–Christov MHD hybrid nanofluid flow with bioconvection",
+    "authors": [
+      "Li Ziming",
+      "Nouman Ijaz",
+      "Muhammad Nazim",
+      "Abdinn Albadri",
+      "Hafiza Elbadie",
+      "Nwrh M Albqmi",
+      "Ahmed Zeeshan",
+      "Alamirew Dawit"
+    ],
+    "year": 2026,
+    "date": "2026-12-06",
+    "venue": "Discover Nano",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1186/s11671-026-05206-0",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-08",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1186%2Fs11671-026-05206-0",
+        "checked": "2026-12-08"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7247017644",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "10.1038/s41467-026-79714-z",
+    "doi": "10.1038/s41467-026-79714-z",
+    "title": "Emergent weight morphologies in deep neural networks",
+    "authors": [
+      "Pascal de Jong",
+      "Felix J. Meigel",
+      "Steffen Rulands"
+    ],
+    "year": 2026,
+    "date": "2026-12-06",
+    "venue": "Nature Communications",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1038/s41467-026-79714-z",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-08",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1038%2Fs41467-026-79714-z",
+        "checked": "2026-12-08"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W4406316698",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
     "id": "10.15625/0866-7136/24587",
     "doi": "10.15625/0866-7136/24587",
     "title": "A Load-Factor-Conditioned physics-informed surrogate network for linear elasticity",
