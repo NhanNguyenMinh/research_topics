@@ -1,5 +1,188 @@
 [
   {
+    "id": "10.4028/p-w1jjws",
+    "doi": "10.4028/p-w1jjws",
+    "title": "Reliability Analysis of Free Vibration of SWCNT Composite Plate",
+    "authors": [
+      "Jitendra Singh",
+      "Ajay Prabhakar",
+      "Santosh Prasad"
+    ],
+    "year": 2026,
+    "date": "2026-12-09",
+    "venue": "Materials Science Forum",
+    "type": "journal-article",
+    "url": "https://doi.org/10.4028/p-w1jjws",
+    "topics": [
+      "plates"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-10",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.4028%2Fp-w1jjws",
+        "checked": "2026-12-10"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7249580197",
+        "checked": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "10.3389/fbioe.2026.1967398",
+    "doi": "10.3389/fbioe.2026.1967398",
+    "title": "Finite element analysis of intertrochanteric femoral fracture fixation: modeling practices, clinical evidence, and the translation gap. A critical review",
+    "authors": [
+      "Zhiwei Liu",
+      "Pao Wang",
+      "Chun Chen",
+      "Huihui Yu",
+      "Chengsong Lan",
+      "Shengjie Gu",
+      "Baoping Zhao",
+      "Gang Liu"
+    ],
+    "year": 2026,
+    "date": "2026-12-09",
+    "venue": "Frontiers in Bioengineering and Biotechnology",
+    "type": "journal-article",
+    "url": "https://doi.org/10.3389/fbioe.2026.1967398",
+    "topics": [
+      "fem",
+      "fracture"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-10",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.3389%2Ffbioe.2026.1967398",
+        "checked": "2026-12-10"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7249954127",
+        "checked": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "10.14445/23488352/ijce-v13i11p102",
+    "doi": "10.14445/23488352/ijce-v13i11p102",
+    "title": "Deep Learning-based Spatial Analysis of THM-Informed Degradation in Unstabilized Rammed Earth Walls",
+    "authors": [
+      "Chaymae Salhi",
+      "Mouna El Mkhalet",
+      "Nouzha Lamdouar"
+    ],
+    "year": 2026,
+    "date": "2026-12-09",
+    "venue": "International Journal of Civil Engineering",
+    "type": "journal-article",
+    "url": "https://doi.org/10.14445/23488352/ijce-v13i11p102",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-10",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.14445%2F23488352%2Fijce-v13i11p102",
+        "checked": "2026-12-10"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7249728844",
+        "checked": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "10.5194/egusphere-2026-6175",
+    "doi": "10.5194/egusphere-2026-6175",
+    "title": "Full-depth hydro-fracture is not a sufficient criterion for unbound lateral propagation in ice-shelves",
+    "authors": [
+      "Tim Hageman",
+      "G. Hilmar Gudmundsson"
+    ],
+    "year": 2026,
+    "date": "2026-12-08",
+    "venue": "",
+    "type": "posted-content",
+    "url": "https://doi.org/10.5194/egusphere-2026-6175",
+    "topics": [
+      "fracture"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-10",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.5194%2Fegusphere-2026-6175",
+        "checked": "2026-12-10"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7248803627",
+        "checked": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "10.1007/s00419-026-03223-0",
+    "doi": "10.1007/s00419-026-03223-0",
+    "title": "From stiffness to strength: brittle fracture of graded structures obtained by topology optimization",
+    "authors": [
+      "Alexander Schlüter",
+      "Ján Pravda",
+      "Dustin Roman Jantos",
+      "Philipp Junker",
+      "Ralf Müller"
+    ],
+    "year": 2026,
+    "date": "2026-12-08",
+    "venue": "Archive of Applied Mechanics",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1007/s00419-026-03223-0",
+    "topics": [
+      "design",
+      "fracture"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-10",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1007%2Fs00419-026-03223-0",
+        "checked": "2026-12-10"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7248870013",
+        "checked": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "10.1186/s11671-026-05211-3",
     "doi": "10.1186/s11671-026-05211-3",
     "title": "Deep learning surrogate modeling of MHD Eyring-Powell nanofluid flow with Brownian motion, thermophoresis, and viscous effects",
