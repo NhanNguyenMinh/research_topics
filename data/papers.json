@@ -1,5 +1,157 @@
 [
   {
+    "id": "10.1007/s11242-026-02372-8",
+    "doi": "10.1007/s11242-026-02372-8",
+    "title": "A Physics-Informed Computational Framework for Forward Prediction and Inverse Closure Learning of Pore-Scale Biofilm Growth",
+    "authors": [
+      "Qiang Ye",
+      "Guangfeng Zhu",
+      "Qiang Zheng",
+      "Yu Wu",
+      "Lingzao Zeng"
+    ],
+    "year": 2026,
+    "date": "2026-12-13",
+    "venue": "Transport in Porous Media",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1007/s11242-026-02372-8",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-14",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1007%2Fs11242-026-02372-8",
+        "checked": "2026-12-14"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7171386206",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "10.1002/aisy.70652",
+    "doi": "10.1002/aisy.70652",
+    "title": "MLIPAudit: Benchmarking Machine Learning Interatomic Potentials on Downstream Chemical and Biomolecular Tasks",
+    "authors": [
+      "Leon Wehrhan",
+      "Lucien Walewski",
+      "Massimo Bortone",
+      "Marco Carobene",
+      "Marie Bluntzer",
+      "Heloise Chomet",
+      "Jules Tilly",
+      "Christoph Brunken",
+      "Silvia Acosta‐Gutierrez"
+    ],
+    "year": 2026,
+    "date": "2026-12-13",
+    "venue": "Advanced Intelligent Systems",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1002/aisy.70652",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-14",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1002%2Faisy.70652",
+        "checked": "2026-12-14"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7106851348",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "10.1038/s41598-026-83346-0",
+    "doi": "10.1038/s41598-026-83346-0",
+    "title": "Machine learning surrogate for hydro-mechanical swelling of clay–sulfate rocks",
+    "authors": [
+      "Reza Taherdangkoo",
+      "Mostafa Mollaali",
+      "Matthias Ehrhardt",
+      "Thomas Nagel",
+      "Lyesse Laloui",
+      "Alessio Ferrari",
+      "Christoph Butscher"
+    ],
+    "year": 2026,
+    "date": "2026-12-12",
+    "venue": "Scientific Reports",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1038/s41598-026-83346-0",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-14",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1038%2Fs41598-026-83346-0",
+        "checked": "2026-12-14"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W4407371094",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "10.1038/s41598-026-78074-4",
+    "doi": "10.1038/s41598-026-78074-4",
+    "title": "Analytical study and empirical design equations for ferrocement-reinforced RC beams under flexural loading and elevated temperatures",
+    "authors": [
+      "Taha A. El-Sayed",
+      "Abdelrahman M. Youssef",
+      "Ali S. Shanour"
+    ],
+    "year": 2026,
+    "date": "2026-12-12",
+    "venue": "Scientific Reports",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1038/s41598-026-78074-4",
+    "topics": [
+      "plates"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-14",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1038%2Fs41598-026-78074-4",
+        "checked": "2026-12-14"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7250744976",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
     "id": "10.4028/p-w1jjws",
     "doi": "10.4028/p-w1jjws",
     "title": "Reliability Analysis of Free Vibration of SWCNT Composite Plate",
