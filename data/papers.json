@@ -1,5 +1,71 @@
 [
   {
+    "id": "10.21203/rs.3.rs-10086022/v1",
+    "doi": "10.21203/rs.3.rs-10086022/v1",
+    "title": "Explainable Machine Learning for Predicting Hydrodynamic Residuary Resistance in Sailing Yachts",
+    "authors": [
+      "Alok Naik"
+    ],
+    "year": 2026,
+    "date": "2026-12-14",
+    "venue": "",
+    "type": "posted-content",
+    "url": "https://doi.org/10.21203/rs.3.rs-10086022/v1",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-15",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.21203%2Frs.3.rs-10086022%2Fv1",
+        "checked": "2026-12-15"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7160871541",
+        "checked": "2026-12-15"
+      }
+    ]
+  },
+  {
+    "id": "10.15632/jtam-pl/241315",
+    "doi": "10.15632/jtam-pl/241315",
+    "title": "Maximizing the critical load of a variable-thickness orthotropic beam via intermediate support optimization",
+    "authors": [
+      "Karen Baghdasaryan"
+    ],
+    "year": 2026,
+    "date": "2026-12-14",
+    "venue": "Journal of Theoretical and Applied Mechanics",
+    "type": "journal-article",
+    "url": "https://doi.org/10.15632/jtam-pl/241315",
+    "topics": [
+      "plates"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-15",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.15632%2Fjtam-pl%2F241315",
+        "checked": "2026-12-15"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7251772305",
+        "checked": "2026-12-15"
+      }
+    ]
+  },
+  {
     "id": "10.1007/s11242-026-02372-8",
     "doi": "10.1007/s11242-026-02372-8",
     "title": "A Physics-Informed Computational Framework for Forward Prediction and Inverse Closure Learning of Pore-Scale Biofilm Growth",
