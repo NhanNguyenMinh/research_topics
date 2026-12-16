@@ -1,5 +1,80 @@
 [
   {
+    "id": "10.3390/ma19245353",
+    "doi": "10.3390/ma19245353",
+    "title": "Stochastic-Pore-Based Numerical Study and Multi-Objective Optimization of Graded Aluminum Foam Sandwich Panels Under Impact Bending",
+    "authors": [
+      "Xin Zhong",
+      "Yu Tang",
+      "Yibo Wang",
+      "Kun Yang",
+      "Lin Lin",
+      "Min Liu",
+      "Yuan Yao",
+      "Di Wu"
+    ],
+    "year": 2026,
+    "date": "2026-12-15",
+    "venue": "Materials",
+    "type": "journal-article",
+    "url": "https://doi.org/10.3390/ma19245353",
+    "topics": [
+      "plates"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-16",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.3390%2Fma19245353",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7252391607",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "10.5194/isprs-archives-l-2-w1-2026-187-2026",
+    "doi": "10.5194/isprs-archives-l-2-w1-2026-187-2026",
+    "title": "Conceptual Workflow for Generating Shell Meshes from 3D Scans of Sheet Metal Parts",
+    "authors": [
+      "Tuyen Nguyen",
+      "Sebastian Langula",
+      "Alexander Brosius"
+    ],
+    "year": 2026,
+    "date": "2026-12-14",
+    "venue": "The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences",
+    "type": "journal-article",
+    "url": "https://doi.org/10.5194/isprs-archives-l-2-w1-2026-187-2026",
+    "topics": [
+      "plates"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-16",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.5194%2Fisprs-archives-l-2-w1-2026-187-2026",
+        "checked": "2026-12-16"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7252003207",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "10.21203/rs.3.rs-10086022/v1",
     "doi": "10.21203/rs.3.rs-10086022/v1",
     "title": "Explainable Machine Learning for Predicting Hydrodynamic Residuary Resistance in Sailing Yachts",
