@@ -1,15 +1,12 @@
 {
-  "data_updated_at": "2026-12-16T11:45:29.392058+00:00",
-  "last_attempt_at": "2026-12-17T05:55:15.128907+00:00",
-  "message": "Đã bổ sung 0 công bố; đối chiếu 18 DOI. Một số nguồn chưa kiểm tra được; giữ lại dữ liệu hiện có.",
-  "added": 0,
-  "checked": 18,
+  "data_updated_at": "2026-12-18T05:27:01.384436+00:00",
+  "last_attempt_at": "2026-12-18T05:27:01.384436+00:00",
+  "message": "Đã bổ sung 3 công bố; đối chiếu 21 DOI. Một số nguồn chưa kiểm tra được; giữ lại dữ liệu hiện có.",
+  "added": 3,
+  "checked": 21,
   "rejected": 18,
   "state": "partial",
   "errors": [
-    "Crossref: HTTPError",
-    "Crossref: HTTPError",
-    "Crossref: HTTPError",
     "Crossref: HTTPError",
     "Crossref: HTTPError",
     "Crossref: HTTPError"

@@ -1,5 +1,128 @@
 [
   {
+    "id": "10.1137/26m1841495",
+    "doi": "10.1137/26m1841495",
+    "title": "Projected Sobolev Natural Gradient Descent for Efficient Neural Network Solution of the Gross–Pitaevskii Equation",
+    "authors": [
+      "Chenglong Bao",
+      "Chen Cui",
+      "Kai Jiang",
+      "Shi Shu"
+    ],
+    "year": 2026,
+    "date": "2026-12-16",
+    "venue": "SIAM Journal on Scientific Computing",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1137/26m1841495",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-18",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1137%2F26m1841495",
+        "checked": "2026-12-18"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7115565806",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "10.1007/s10845-026-03028-6",
+    "doi": "10.1007/s10845-026-03028-6",
+    "title": "Towards hybrid and explainable data-driven models for forming processes: addressing the gap between simulation, process data, and model validation",
+    "authors": [
+      "Daria Gelbich",
+      "Markus Schumann",
+      "Jonas Moske",
+      "Philipp Niemietz",
+      "Pascal Heinzelmann",
+      "Jonas Knoche",
+      "Eduard Ortlieb",
+      "Artem Alimov",
+      "Marion Vogel",
+      "Christoph Hartmann",
+      "Christine Heinzel",
+      "Adili Yiming",
+      "Steffen Ihlenfeldt",
+      "Noomane Ben Khalifa",
+      "Wolfram Volk",
+      "Marion Merklein",
+      "Sebastian Härtel",
+      "Bernd–Arno Behrens",
+      "Bernd Engel",
+      "Mathias Liewald",
+      "Peter Groche",
+      "Thomas Bergs"
+    ],
+    "year": 2026,
+    "date": "2026-12-16",
+    "venue": "Journal of Intelligent Manufacturing",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1007/s10845-026-03028-6",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-18",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1007%2Fs10845-026-03028-6",
+        "checked": "2026-12-18"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7123811732",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "10.1007/s10606-026-09558-0",
+    "doi": "10.1007/s10606-026-09558-0",
+    "title": "The Illusion of Synthetic Partnership: How Generative AI Reconfigures the Sociotechnical Dynamics of Cooperative Work",
+    "authors": [
+      "Thomas Ludwig"
+    ],
+    "year": 2026,
+    "date": "2026-12-16",
+    "venue": "Computer Supported Cooperative Work (CSCW)",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1007/s10606-026-09558-0",
+    "topics": [
+      "design"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-18",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1007%2Fs10606-026-09558-0",
+        "checked": "2026-12-18"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7252538768",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
     "id": "10.3390/ma19245353",
     "doi": "10.3390/ma19245353",
     "title": "Stochastic-Pore-Based Numerical Study and Multi-Objective Optimization of Graded Aluminum Foam Sandwich Panels Under Impact Bending",
