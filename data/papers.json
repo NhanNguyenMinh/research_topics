@@ -1,5 +1,79 @@
 [
   {
+    "id": "10.1088/1361-6633/aed008",
+    "doi": "10.1088/1361-6633/aed008",
+    "title": "Physics-informed machine learning in spintronics: From modeling and inverse problems to neuromorphic and autonomous systems",
+    "authors": [
+      "Fengjun Zhuo",
+      "Zhenyu Dai",
+      "Mengchao Jiang",
+      "Aurelien Manchon",
+      "Hongxin Yang",
+      "Zhenxiang Cheng"
+    ],
+    "year": 2026,
+    "date": "2026-12-17",
+    "venue": "Reports on Progress in Physics",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1088/1361-6633/aed008",
+    "topics": [
+      "sciml",
+      "inverse"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-19",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1088%2F1361-6633%2Faed008",
+        "checked": "2026-12-19"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7252486798",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "10.1038/s41598-026-80351-1",
+    "doi": "10.1038/s41598-026-80351-1",
+    "title": "Characterization of low emissibility/laminate glass coated graphene extracted from beneficiated natural occurring graphite hybrid composite for bullet resistant glass application",
+    "authors": [
+      "Christian Okechukwu Ogumka",
+      "Danjuma Saleh Yawas",
+      "Malachy Sumaila"
+    ],
+    "year": 2026,
+    "date": "2026-12-17",
+    "venue": "Scientific Reports",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1038/s41598-026-80351-1",
+    "topics": [
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-19",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1038%2Fs41598-026-80351-1",
+        "checked": "2026-12-19"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7252739714",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
     "id": "10.1137/26m1841495",
     "doi": "10.1137/26m1841495",
     "title": "Projected Sobolev Natural Gradient Descent for Efficient Neural Network Solution of the Gross–Pitaevskii Equation",
