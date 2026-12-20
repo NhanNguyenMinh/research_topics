@@ -1,5 +1,158 @@
 [
   {
+    "id": "10.1103/3ld8-317p",
+    "doi": "10.1103/3ld8-317p",
+    "title": "Toward solving general relativity with physics-informed neural networks",
+    "authors": [
+      "Juan A. Carretero",
+      "Jorge F. Urbán",
+      "Fernando Abalos",
+      "Joan Massó",
+      "Oscar A. Reula",
+      "Jose A. Pons",
+      "Carlos Palenzuela"
+    ],
+    "year": 2026,
+    "date": "2026-12-18",
+    "venue": "Physical Review D",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1103/3ld8-317p",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-20",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1103%2F3ld8-317p",
+        "checked": "2026-12-20"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7215115610",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "10.1088/2632-2153/aed105",
+    "doi": "10.1088/2632-2153/aed105",
+    "title": "Exploring the boundaries of differentiable radiation transport and detector simulation",
+    "authors": [
+      "Jeffrey Krupa",
+      "Yiyang Zhao",
+      "Mihaly Novak",
+      "Max Aehle",
+      "Max Sagebaum",
+      "Long Chen",
+      "Nicolas Gauger",
+      "David Lange",
+      "Vassil Vassilev",
+      "Miaoyuan Liu",
+      "Lukas Heinrich",
+      "Michael Kagan"
+    ],
+    "year": 2026,
+    "date": "2026-12-18",
+    "venue": "Machine Learning: Science and Technology",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1088/2632-2153/aed105",
+    "topics": [
+      "design"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-20",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1088%2F2632-2153%2Faed105",
+        "checked": "2026-12-20"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7160866510",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "10.1088/1361-651x/aecaed",
+    "doi": "10.1088/1361-651x/aecaed",
+    "title": "Physics-informed multi-task neural network for fatigue-life prediction of high-strength bolts",
+    "authors": [
+      "Ahtisham Karim",
+      "Jianhui Liu",
+      "Hamidtariq Mughal"
+    ],
+    "year": 2026,
+    "date": "2026-12-18",
+    "venue": "Modelling and Simulation in Materials Science and Engineering",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1088/1361-651x/aecaed",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-20",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1088%2F1361-651x%2Faecaed",
+        "checked": "2026-12-20"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7247560601",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "10.1007/s42452-026-10147-5",
+    "doi": "10.1007/s42452-026-10147-5",
+    "title": "Bayesian risk estimation and intelligent sensor optimization method based on Variational Autoencoder",
+    "authors": [
+      "Ting Han",
+      "Cheng Jiang",
+      "Guoping Li"
+    ],
+    "year": 2026,
+    "date": "2026-12-18",
+    "venue": "Discover Applied Sciences",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1007/s42452-026-10147-5",
+    "topics": [
+      "rom"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-20",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1007%2Fs42452-026-10147-5",
+        "checked": "2026-12-20"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7204221801",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "10.1088/1361-6633/aed008",
     "doi": "10.1088/1361-6633/aed008",
     "title": "Physics-informed machine learning in spintronics: From modeling and inverse problems to neuromorphic and autonomous systems",
