@@ -1,5 +1,77 @@
 [
   {
+    "id": "10.1038/s41598-026-84603-y",
+    "doi": "10.1038/s41598-026-84603-y",
+    "title": "Interfacial pull-out mechanics of graphene nanoplatelet-functionalized para-aramid fabrics through experiments and physics-guided machine-learning modelling",
+    "authors": [
+      "Havva Esra Bakbak",
+      "Erman Bilisik",
+      "Kadir Bilisik"
+    ],
+    "year": 2026,
+    "date": "2026-12-19",
+    "venue": "Scientific Reports",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1038/s41598-026-84603-y",
+    "topics": [
+      "plates",
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-21",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1038%2Fs41598-026-84603-y",
+        "checked": "2026-12-21"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7253011431",
+        "checked": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "10.1002/jomd.70036",
+    "doi": "10.1002/jomd.70036",
+    "title": "Single‐Pass Machine Learning for Robust Design Under Data Uncertainty",
+    "authors": [
+      "Jiawei Wu",
+      "Huaqing Zhang",
+      "Liangqi Wan",
+      "Yunxia Han"
+    ],
+    "year": 2026,
+    "date": "2026-12-19",
+    "venue": "Journal of Mechanical Design",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1002/jomd.70036",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-21",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1002%2Fjomd.70036",
+        "checked": "2026-12-21"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7143946699",
+        "checked": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "10.1103/3ld8-317p",
     "doi": "10.1103/3ld8-317p",
     "title": "Toward solving general relativity with physics-informed neural networks",
@@ -118,6 +190,43 @@
     ]
   },
   {
+    "id": "10.1038/s41598-026-84999-7",
+    "doi": "10.1038/s41598-026-84999-7",
+    "title": "Dual fractional quantum magneto-photo-thermoelastic transport in thermally graded semiconductors with spatially distributed damage under laser excitation",
+    "authors": [
+      "Alwaleed Kamel",
+      "Hesham A. Abdelghafar",
+      "Fulin Shang",
+      "Khaled Lotfy",
+      "Ibrahim S. Elshazly"
+    ],
+    "year": 2026,
+    "date": "2026-12-18",
+    "venue": "Scientific Reports",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1038/s41598-026-84999-7",
+    "topics": [
+      "inverse"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-21",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1038%2Fs41598-026-84999-7",
+        "checked": "2026-12-21"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7252818270",
+        "checked": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "10.1007/s42452-026-10147-5",
     "doi": "10.1007/s42452-026-10147-5",
     "title": "Bayesian risk estimation and intelligent sensor optimization method based on Variational Autoencoder",
@@ -149,6 +258,42 @@
         "name": "OpenAlex",
         "url": "https://openalex.org/W7204221801",
         "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "10.1007/s11665-026-15679-w",
+    "doi": "10.1007/s11665-026-15679-w",
+    "title": "Heat-Treatment Effects on Tensile Failure of CT-Characterized LPBF 18Ni300 Gyroid Lattices",
+    "authors": [
+      "Abdullah El Sabea",
+      "Mateusz Kowalski",
+      "Kevin Moj",
+      "Andrzej Kurek"
+    ],
+    "year": 2026,
+    "date": "2026-12-18",
+    "venue": "Journal of Materials Engineering and Performance",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1007/s11665-026-15679-w",
+    "topics": [
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-21",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1007%2Fs11665-026-15679-w",
+        "checked": "2026-12-21"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7252914700",
+        "checked": "2026-12-21"
       }
     ]
   },
