@@ -1,5 +1,227 @@
 [
   {
+    "id": "10.21203/rs.3.rs-11843349/v1",
+    "doi": "10.21203/rs.3.rs-11843349/v1",
+    "title": "Folding-Dependent Electro-Hygrothermal Vibrations of Graphene-Origami-Reinforced Smart Annular Microplates: A Sinusoidal Strain-Gradient Approach",
+    "authors": [
+      "Zeinab Jahanbin",
+      "Saeed Amir",
+      "Ehsan Arshid"
+    ],
+    "year": 2026,
+    "date": "2026-12-21",
+    "venue": "",
+    "type": "posted-content",
+    "url": "https://doi.org/10.21203/rs.3.rs-11843349/v1",
+    "topics": [
+      "plates",
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-23",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.21203%2Frs.3.rs-11843349%2Fv1",
+        "checked": "2026-12-23"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7253835646",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "10.1186/s13321-026-01362-8",
+    "doi": "10.1186/s13321-026-01362-8",
+    "title": "Thermodynamic descriptors from molecular dynamics as machine learning features for extrapolable property prediction",
+    "authors": [
+      "Nuria H. Espejo",
+      "Pablo Llombart",
+      "Andrés González de Castilla",
+      "Jorge Ramirez",
+      "Jorge R. Espinosa",
+      "Adiran Garaizar"
+    ],
+    "year": 2026,
+    "date": "2026-12-21",
+    "venue": "Journal of Cheminformatics",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1186/s13321-026-01362-8",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-23",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1186%2Fs13321-026-01362-8",
+        "checked": "2026-12-23"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7135197544",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "10.1038/s41598-026-85028-3",
+    "doi": "10.1038/s41598-026-85028-3",
+    "title": "Correlations of performance with morphology in highly porous poly(lactic acid)/epoxidized natural rubber foams for tissue engineering",
+    "authors": [
+      "Aidin Jafari",
+      "Ladan Amini-Shirazi",
+      "Ahmadreza Abbasi",
+      "Jamshid Mohammadi-Roshandeh",
+      "Muhammad Naqvi",
+      "Hossein Ali Khonakdar",
+      "Farkhondeh Hemmati"
+    ],
+    "year": 2026,
+    "date": "2026-12-21",
+    "venue": "Scientific Reports",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1038/s41598-026-85028-3",
+    "topics": [
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-23",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1038%2Fs41598-026-85028-3",
+        "checked": "2026-12-23"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7253827037",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "10.1017/jfm.2026.12422",
+    "doi": "10.1017/jfm.2026.12422",
+    "title": "Direct numerical simulations of turbulent flows in triply periodic minimal surface porous media",
+    "authors": [
+      "Adrian Rusnak",
+      "Francois Chedevergne",
+      "Rémi Roncen"
+    ],
+    "year": 2026,
+    "date": "2026-12-21",
+    "venue": "Journal of Fluid Mechanics",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1017/jfm.2026.12422",
+    "topics": [
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-23",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1017%2Fjfm.2026.12422",
+        "checked": "2026-12-23"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7171750796",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "10.1007/s40820-026-02366-7",
+    "doi": "10.1007/s40820-026-02366-7",
+    "title": "Ordered Mesoporous Carbon for Sodium-Ion Batteries: Addressing the Challenges of High-Rate Capability and Long-Cycle Life",
+    "authors": [
+      "Wenjie Ma",
+      "Peiyu Huang",
+      "Yajun He",
+      "Christian M. Pichler",
+      "Dong Gu"
+    ],
+    "year": 2026,
+    "date": "2026-12-21",
+    "venue": "Nano-Micro Letters",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1007/s40820-026-02366-7",
+    "topics": [
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-23",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1007%2Fs40820-026-02366-7",
+        "checked": "2026-12-23"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7253780391",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "10.1007/s10409-026-60225-x",
+    "doi": "10.1007/s10409-026-60225-x",
+    "title": "Physics-informed Transformer operator for the prediction of three-dimensional turbulence",
+    "authors": [
+      "Zhihong Guo",
+      "Sunan Zhao",
+      "Huiyu Yang",
+      "Yunpeng Wang",
+      "Jianchun Wang"
+    ],
+    "year": 2026,
+    "date": "2026-12-21",
+    "venue": "Acta Mechanica Sinica",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1007/s10409-026-60225-x",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-23",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1007%2Fs10409-026-60225-x",
+        "checked": "2026-12-23"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7125929499",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "10.1002/mrm.70717",
     "doi": "10.1002/mrm.70717",
     "title": "Data‐Driven Synthesis of Magnetic Resonance Spectroscopy Data Using a Variational Autoencoder",
