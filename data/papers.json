@@ -1,5 +1,216 @@
 [
   {
+    "id": "10.65731/ama/2026-0100",
+    "doi": "10.65731/ama/2026-0100",
+    "title": "Shear Effect Near Clamped Ends of a Homogeneous Beam under Bending: Stress State",
+    "authors": [
+      "Krzysztof MAGNUCKI",
+      "Ewa MAGNUCKA-BLANDZI",
+      "Piotr KĘDZIA"
+    ],
+    "year": 2026,
+    "date": "2026-12-22",
+    "venue": "Acta Mechanica et Automatica",
+    "type": "journal-article",
+    "url": "https://doi.org/10.65731/ama/2026-0100",
+    "topics": [
+      "plates"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-24",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.65731%2Fama%2F2026-0100",
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7254008378",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "10.21203/rs.3.rs-12008517/v1",
+    "doi": "10.21203/rs.3.rs-12008517/v1",
+    "title": "eCNNTO: Generalizable and Data-Efficient Deep Learning for Accelerated Minimum-Compliance Topology Optimization",
+    "authors": [
+      "Shengbiao Lu",
+      "Xiaodong Wei"
+    ],
+    "year": 2026,
+    "date": "2026-12-22",
+    "venue": "",
+    "type": "posted-content",
+    "url": "https://doi.org/10.21203/rs.3.rs-12008517/v1",
+    "topics": [
+      "sciml",
+      "design"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-24",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.21203%2Frs.3.rs-12008517%2Fv1",
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7165401030",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "10.1103/8wpt-9bpq",
+    "doi": "10.1103/8wpt-9bpq",
+    "title": "Machine learning models for subgrid interfacial area in two-phase flows",
+    "authors": [
+      "Anirban Bhattacharjee",
+      "Luis H. Hatashita",
+      "Suhas S. Jain"
+    ],
+    "year": 2026,
+    "date": "2026-12-22",
+    "venue": "Physical Review Fluids",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1103/8wpt-9bpq",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-24",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1103%2F8wpt-9bpq",
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7156728605",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "10.1088/2632-2153/aed289",
+    "doi": "10.1088/2632-2153/aed289",
+    "title": "3D Magnetic Field Reconstruction and Mapping with Physics-Informed Neural Networks",
+    "authors": [
+      "Haohan Yu",
+      "Zhanxu Hao",
+      "Bingzhi Li",
+      "Zejia Lu",
+      "Xiang Chen",
+      "Liang Li"
+    ],
+    "year": 2026,
+    "date": "2026-12-22",
+    "venue": "Machine Learning: Science and Technology",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1088/2632-2153/aed289",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-24",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1088%2F2632-2153%2Faed289",
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7162395247",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "10.1007/s42452-026-09319-0",
+    "doi": "10.1007/s42452-026-09319-0",
+    "title": "Damage identification analysis based on stress distribution patterns in suspension bridge decks",
+    "authors": [
+      "Xingshun Liu",
+      "Kun Ma"
+    ],
+    "year": 2026,
+    "date": "2026-12-22",
+    "venue": "Discover Applied Sciences",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1007/s42452-026-09319-0",
+    "topics": [
+      "inverse"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-24",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1007%2Fs42452-026-09319-0",
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7253942441",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "10.69644/ivk-2026-03-0347",
+    "doi": "10.69644/ivk-2026-03-0347",
+    "title": "Layerwise finite element for free vibration analysis of geometrically imperfect FGM plates",
+    "authors": [
+      "Marina Ćetković"
+    ],
+    "year": 2026,
+    "date": "2026-12-21",
+    "venue": "Structural Integrity and Life",
+    "type": "journal-article",
+    "url": "https://doi.org/10.69644/ivk-2026-03-0347",
+    "topics": [
+      "plates",
+      "fem"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-24",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.69644%2Fivk-2026-03-0347",
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7213543066",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
     "id": "10.21203/rs.3.rs-11843349/v1",
     "doi": "10.21203/rs.3.rs-11843349/v1",
     "title": "Folding-Dependent Electro-Hygrothermal Vibrations of Graphene-Origami-Reinforced Smart Annular Microplates: A Sinusoidal Strain-Gradient Approach",
@@ -218,6 +429,43 @@
         "name": "OpenAlex",
         "url": "https://openalex.org/W7125929499",
         "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "10.1002/adem.71506",
+    "doi": "10.1002/adem.71506",
+    "title": "Influence of Layer Thickness and Substrate Porosity on the Elastohydrodynamic and Stress Response of Dense‐Porous Metallic Layered Contacts",
+    "authors": [
+      "Olaf Grutza",
+      "Stefan Paulus",
+      "Simon Graf",
+      "Stefan Thielen",
+      "Oliver Koch"
+    ],
+    "year": 2026,
+    "date": "2026-12-21",
+    "venue": "Advanced Engineering Materials",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1002/adem.71506",
+    "topics": [
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-24",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1002%2Fadem.71506",
+        "checked": "2026-12-24"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7253980796",
+        "checked": "2026-12-24"
       }
     ]
   },
