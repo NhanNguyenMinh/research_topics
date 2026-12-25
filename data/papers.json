@@ -143,6 +143,44 @@
     ]
   },
   {
+    "id": "10.1038/s42256-026-01360-3",
+    "doi": "10.1038/s42256-026-01360-3",
+    "title": "Physics-inspired neural networks enable efficient graph colouring",
+    "authors": [
+      "Lorenzo Colantonio",
+      "Andrea Cacioppo",
+      "Federico Scarpati",
+      "Maria Chiara Angelini",
+      "Federico Ricci-Tersenghi",
+      "Stefano Giagu"
+    ],
+    "year": 2026,
+    "date": "2026-12-22",
+    "venue": "Nature Machine Intelligence",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1038/s42256-026-01360-3",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-25",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1038%2Fs42256-026-01360-3",
+        "checked": "2026-12-25"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W4406444139",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "10.1007/s42452-026-09319-0",
     "doi": "10.1007/s42452-026-09319-0",
     "title": "Damage identification analysis based on stress distribution patterns in suspension bridge decks",
