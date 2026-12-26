@@ -1,5 +1,265 @@
 [
   {
+    "id": "10.5269/bspm.86066",
+    "doi": "10.5269/bspm.86066",
+    "title": "A Machine Learning Paradigm to Analyze the Three-Dimensional Radiative Non-Axisymmetric Homann Type Stagnation Point Penta-Hybrid Nanofluid Flows",
+    "authors": [
+      "Bilal Ahmad Khan",
+      "Asad Ullah",
+      "Fawad Ahmad",
+      "Malik Muhammad Abu Bakar",
+      "Muhammad Imran"
+    ],
+    "year": 2026,
+    "date": "2026-12-24",
+    "venue": "Boletim da Sociedade Paranaense de Matemática",
+    "type": "journal-article",
+    "url": "https://doi.org/10.5269/bspm.86066",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-26",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.5269%2Fbspm.86066",
+        "checked": "2026-12-26"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7254166450",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "10.34257/gjrea259189",
+    "doi": "10.34257/gjrea259189",
+    "title": "Research Progress on Preparation and Application of Fe-Si based Intermetallic Porous Materials",
+    "authors": [
+      "Yukun YANG",
+      "Prof. Shuai JI",
+      "Jinlong GUO"
+    ],
+    "year": 2026,
+    "date": "2026-12-24",
+    "venue": "Global Journal of Researches in Engineering",
+    "type": "journal-article",
+    "url": "https://doi.org/10.34257/gjrea259189",
+    "topics": [
+      "materials"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-26",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.34257%2Fgjrea259189",
+        "checked": "2026-12-26"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7223694919",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "10.1103/rbyr-f3wj",
+    "doi": "10.1103/rbyr-f3wj",
+    "title": "Inverse design of topological interface and corner states in two-dimensional phononic crystals via deep learning",
+    "authors": [
+      "Xue-Qian Zhang",
+      "Jincheng Tang",
+      "Tian-Xue Ma",
+      "Yue-Sheng Wang",
+      "Vinícius Fonseca Dal Poggetto",
+      "Vicent Romero-García"
+    ],
+    "year": 2026,
+    "date": "2026-12-24",
+    "venue": "Physical Review Applied",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1103/rbyr-f3wj",
+    "topics": [
+      "sciml",
+      "design"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-26",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1103%2Frbyr-f3wj",
+        "checked": "2026-12-26"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7236678903",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "10.1088/1402-4896/aed058",
+    "doi": "10.1088/1402-4896/aed058",
+    "title": "Transient hypersonic flow field prediction model based on Lie–Poisson symplectic neural network",
+    "authors": [
+      "Jiachen Tong",
+      "Haiying Li",
+      "Bin Xu",
+      "Qinglin Zhu"
+    ],
+    "year": 2026,
+    "date": "2026-12-24",
+    "venue": "Physica Scripta",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1088/1402-4896/aed058",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-26",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1088%2F1402-4896%2Faed058",
+        "checked": "2026-12-26"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7252724395",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "10.1021/acsanm.6c03788",
+    "doi": "10.1021/acsanm.6c03788",
+    "title": "Cross-Geometry Transferability Assessment of Universal Machine Learning Interatomic Potentials: From Bulk Materials to Atomic Nanowires",
+    "authors": [
+      "Pedro H. M. Zanineli",
+      "Bruno Focassio",
+      "Gabriel R. Schleder"
+    ],
+    "year": 2026,
+    "date": "2026-12-24",
+    "venue": "ACS Applied Nano Materials",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1021/acsanm.6c03788",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-26",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1021%2Facsanm.6c03788",
+        "checked": "2026-12-26"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7202118512",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "10.1002/nme.70513",
+    "doi": "10.1002/nme.70513",
+    "title": "Multi‐Fidelity Surrogates for Mechanics of Composites: From Co‐Kriging to Multi‐Fidelity Neural Networks",
+    "authors": [
+      "Haizhou Wen",
+      "Elham Kiyani",
+      "Gang Li",
+      "Srikanth Pilla",
+      "George Em Karniadakis",
+      "Zhen Li"
+    ],
+    "year": 2026,
+    "date": "2026-12-24",
+    "venue": "International Journal for Numerical Methods in Engineering",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1002/nme.70513",
+    "topics": [
+      "sciml"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-26",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1002%2Fnme.70513",
+        "checked": "2026-12-26"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7160263054",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "10.1002/nme.70506",
+    "doi": "10.1002/nme.70506",
+    "title": "Isoparametric Concept for Polygonal Reissner–Mindlin Shell Elements",
+    "authors": [
+      "Anna Hellers",
+      "Mathias Reichle",
+      "Emilia Oheim",
+      "Alisa Rozdestvenskyte",
+      "Pascal Meyer",
+      "Bjorn Sauren",
+      "Leif Kobbelt",
+      "Sven Klinkel"
+    ],
+    "year": 2026,
+    "date": "2026-12-23",
+    "venue": "International Journal for Numerical Methods in Engineering",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1002/nme.70506",
+    "topics": [
+      "plates"
+    ],
+    "featured": false,
+    "reason": "",
+    "discovered_on": "2026-12-26",
+    "metadata_status": "verified-crossref",
+    "selection": "topic-discovery",
+    "sources": [
+      {
+        "name": "Crossref",
+        "url": "https://api.crossref.org/works/10.1002%2Fnme.70506",
+        "checked": "2026-12-26"
+      },
+      {
+        "name": "OpenAlex",
+        "url": "https://openalex.org/W7254171272",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "10.65731/ama/2026-0100",
     "doi": "10.65731/ama/2026-0100",
     "title": "Shear Effect Near Clamped Ends of a Homogeneous Beam under Bending: Stress State",
